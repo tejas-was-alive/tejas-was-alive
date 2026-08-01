@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @tejas-was-alive
+- 👋 Hi, I’m Tejas Belwalkar
 - 👀 I’m interested in Android development and software development
 - 🌱 I’m currently learning Android dev
 - 💞️ I’m looking to collaborate on nothing
